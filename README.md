@@ -57,9 +57,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=prakaramgurjar8824-bit&theme=radical&hide_border=true" alt="GitHub Streak" width="48%"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prakaramgurjar8824-bit&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
-</p>
+
 
 ---
 
