@@ -48,6 +48,16 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
+## 🚀 Live projects
+
+- **[The Jaipur](https://the-jaipur.pages.dev)** — free real-photo city guide:
+  20 stops, licensed credited photos, researched ticket prices & timings,
+  day planner, real map, stamp passport. Hosted free on Cloudflare Pages.
+- **[The Udaipur](https://the-udaipur.pages.dev)** — sister guide for the City
+  of Lakes: 28 stops, same real-photo, real-price approach.
+- **[TypeVault](https://typevault.pages.dev)** — notes vault unlocked by your
+  typing rhythm. Your typing is your key.
+
 ---
 
 ### 📊 GitHub Stats
